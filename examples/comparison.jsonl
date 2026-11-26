@@ -1,0 +1,5 @@
+{"at": 1, "kind": "claim", "worker": "agent-3", "inventory": "m1", "action": "freeze", "message": "w"}
+{"at": 2, "kind": "txn", "id": "retract_together", "changes": [["finding_retract", "F1"], ["finding_retract", "F2"]]}
+{"at": 3, "kind": "store_ack", "message": "w", "inventory": "m1", "result": "cancelled"}
+{"at": 4, "kind": "inspection", "shop": "south", "inventory": "x1"}
+{"at": 5, "kind": "coverage_observation", "shop": "south", "complete": true}

@@ -1,0 +1,52 @@
+{
+  "edges": [
+    [
+      "ingredient-I",
+      "cook-C"
+    ],
+    [
+      "ingredient-I",
+      "pack-P"
+    ],
+    [
+      "cook-C",
+      "meal-M"
+    ],
+    [
+      "pack-P",
+      "meal-M"
+    ],
+    [
+      "ingredient-J",
+      "meal-M"
+    ]
+  ],
+  "receipts": [
+    {
+      "lot": "meal-M",
+      "shop": "north",
+      "inventory": "m1"
+    },
+    {
+      "lot": "meal-X",
+      "shop": "south",
+      "inventory": "x1"
+    }
+  ],
+  "findings": [
+    {
+      "source": "F1",
+      "root": "ingredient-I",
+      "state": "positive"
+    },
+    {
+      "source": "F2",
+      "root": "ingredient-J",
+      "state": "positive"
+    }
+  ],
+  "coverage": {
+    "north": true,
+    "south": false
+  }
+}

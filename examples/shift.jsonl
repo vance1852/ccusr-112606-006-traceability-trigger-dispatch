@@ -1,0 +1,11 @@
+{"at": 1, "kind": "open_worker", "worker": "agent-1"}
+{"at": 2, "kind": "claim", "worker": "agent-1", "inventory": "m1", "action": "freeze", "message": "f"}
+{"at": 3, "kind": "txn", "id": "remove_path", "changes": [["edge_remove", "cook-C", "meal-M"]]}
+{"at": 4, "kind": "store_ack", "message": "f", "inventory": "m1", "result": "frozen"}
+{"at": 5, "kind": "txn", "id": "remove_source1", "changes": [["finding_retract", "F1"]]}
+{"at": 6, "kind": "txn", "id": "bad_cycle", "changes": [["edge_add", "meal-M", "ingredient-J"], ["finding_retract", "F2"]]}
+{"at": 7, "kind": "txn", "id": "remove_source2", "changes": [["finding_retract", "F2"]]}
+{"at": 8, "kind": "claim", "worker": "agent-1", "inventory": "m1", "action": "unfreeze", "message": "u"}
+{"at": 9, "kind": "restart", "component": "dispatcher"}
+{"at": 10, "kind": "claim", "worker": "agent-2", "inventory": "m1", "action": "unfreeze", "message": "u"}
+{"at": 11, "kind": "store_ack", "message": "u", "inventory": "m1", "result": "available"}
